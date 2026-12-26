@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 92" width="960" height="92">
+  <title>Railway interchange</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#31435e"/>
+    </pattern>
+    <g id="stop" fill="#101c31" stroke="#effaff" stroke-width="3">
+      <circle r="6"/>
+    </g>
+  </defs>
+  <rect width="960" height="92" rx="15" fill="#101c31"/>
+  <rect width="960" height="92" rx="15" fill="url(#grid)"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path stroke="#ae9aff" d="M30 70H221Q230 70 237 63L273 27Q280 20 290 20H547Q557 20 564 27L600 63Q607 70 617 70H930"/>
+    <path stroke="#50e5cb" d="M30 44H357Q367 44 374 51L386 63Q393 70 403 70H507Q517 70 524 63L536 51Q543 44 553 44H930"/>
+    <path stroke="#ffbd70" d="M690 44H733Q743 44 750 37L760 27Q767 20 777 20H930"/>
+  </g>
+  <use href="#stop" x="80" y="44"/><use href="#stop" x="160" y="70"/>
+  <use href="#stop" x="330" y="20"/><use href="#stop" x="455" y="70"/>
+  <use href="#stop" x="500" y="20"/><use href="#stop" x="690" y="44"/>
+  <use href="#stop" x="820" y="20"/><use href="#stop" x="880" y="70"/>
+  <g fill="#101c31" stroke="#effaff" stroke-width="5">
+    <circle cx="256" cy="44" r="10"/><circle cx="581" cy="44" r="10"/>
+  </g>
+</svg>
