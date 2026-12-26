@@ -13,11 +13,27 @@ I write Python tools, build web APIs and develop Android apps. I like working on
 
 ## Languages and tools
 
+<p align="center">
+  <img src="./assets/icons/languages.svg" width="100%" alt="Python, C, C++, JavaScript, Kotlin, HTML, CSS, Flask, React, Node.js and Jetpack Compose"><br>
+  <img src="./assets/icons/tools.svg" width="100%" alt="pandas, PyTorch, TensorFlow, MongoDB, MySQL, SQLite, Git, Linux, Bash, Playwright and GitHub Actions">
+</p>
+
+<details>
+<summary>Tools by category</summary>
+
 - **Languages** · Python, JavaScript, Kotlin, C, C++
 - **AI and data science** · pandas, PyTorch, TensorFlow
 - **Web and mobile** · HTML, CSS, React, Flask, Node.js, Jetpack Compose
 - **Databases** · SQLite, MySQL, MongoDB
 - **Development and testing** · Git, Linux, Bash, Playwright, GitHub Actions
+
+</details>
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ridamranjan/ridamranjan/output/stats.svg" width="560" alt="Contributions, active days, public repositories and most used languages by code bytes across public non-fork repositories">
+</p>
 
 ## Selected work
 
@@ -30,7 +46,9 @@ A browser playground and [Node.js API](https://github.com/ridamranjan/RailData/b
 **[RailExpert](https://github.com/ridamranjan/RailExpert) · Android development**<br>
 A Kotlin app with offline train and station search, live tracking and fare enquiries. [Sample journeys](https://github.com/ridamranjan/RailExpert/blob/main/SETUP.md) let developers try the app without a live service.
 
-## Contribution graph
+## Contribution arcade
+
+<img width="100%" src="https://raw.githubusercontent.com/ridamranjan/ridamranjan/output/arcade.svg" alt="Longest streak and highest daily contribution count in the displayed year">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ridamranjan/ridamranjan/output/pacman-contribution-graph-dark.svg">

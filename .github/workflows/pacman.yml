@@ -1,4 +1,4 @@
-name: Generate pacman animation
+name: Refresh profile graphics
 
 on:
   schedule: # execute every 12 hours
@@ -18,13 +18,20 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate pacman-contribution-graph.svg
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generate contribution calendar
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
 
 
-      - name: push pacman-contribution-graph.svg to the output branch
+      - name: Build public GitHub stats
+        run: node .github/scripts/stats.mjs
+
+      - name: Publish profile graphics
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
